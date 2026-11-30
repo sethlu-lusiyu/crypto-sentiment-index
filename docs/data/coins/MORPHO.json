@@ -1,13 +1,5 @@
 [
   {
-    "ts": "2026-09-01T00:00:00+00:00",
-    "family": "social",
-    "sent": 0.5,
-    "sent_z": null,
-    "mentions": 0,
-    "confidence_flag": "carried"
-  },
-  {
     "ts": "2026-09-01T05:00:00+00:00",
     "family": "social",
     "sent": 0.5,
@@ -2576,22 +2568,6 @@
     "confidence_flag": "carried"
   },
   {
-    "ts": "2026-11-22T21:45:00+00:00",
-    "family": "news",
-    "sent": 0.5379470387707239,
-    "sent_z": null,
-    "mentions": 0,
-    "confidence_flag": "carried"
-  },
-  {
-    "ts": "2026-11-22T21:45:00+00:00",
-    "family": "social",
-    "sent": 0.5,
-    "sent_z": null,
-    "mentions": 0,
-    "confidence_flag": "carried"
-  },
-  {
     "ts": "2026-11-22T22:00:00+00:00",
     "family": "news",
     "sent": 0.5379470387707239,
@@ -3241,6 +3217,38 @@
   },
   {
     "ts": "2026-11-29T18:45:00+00:00",
+    "family": "social",
+    "sent": 0.5,
+    "sent_z": null,
+    "mentions": 0,
+    "confidence_flag": "carried"
+  },
+  {
+    "ts": "2026-11-30T00:30:00+00:00",
+    "family": "news",
+    "sent": 0.5379470387707239,
+    "sent_z": null,
+    "mentions": 0,
+    "confidence_flag": "carried"
+  },
+  {
+    "ts": "2026-11-30T00:30:00+00:00",
+    "family": "social",
+    "sent": 0.5,
+    "sent_z": null,
+    "mentions": 0,
+    "confidence_flag": "carried"
+  },
+  {
+    "ts": "2026-11-30T00:45:00+00:00",
+    "family": "news",
+    "sent": 0.5379470387707239,
+    "sent_z": null,
+    "mentions": 0,
+    "confidence_flag": "carried"
+  },
+  {
+    "ts": "2026-11-30T00:45:00+00:00",
     "family": "social",
     "sent": 0.5,
     "sent_z": null,
