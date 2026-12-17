@@ -69,20 +69,20 @@
       "name": "WhiteBIT Coin"
     },
     {
-      "symbol": "USDE",
-      "name": "Ethena USDe"
-    },
-    {
       "symbol": "ADA",
       "name": "Cardano"
     },
     {
-      "symbol": "DAI",
-      "name": "Dai"
+      "symbol": "USDE",
+      "name": "Ethena USDe"
     },
     {
       "symbol": "XLM",
       "name": "Stellar"
+    },
+    {
+      "symbol": "DAI",
+      "name": "Dai"
     },
     {
       "symbol": "BCH",
@@ -109,16 +109,16 @@
       "name": "Ripple USD"
     },
     {
-      "symbol": "BTW",
-      "name": "Bitway"
-    },
-    {
       "symbol": "AVAX",
       "name": "Avalanche"
     },
     {
       "symbol": "USDG",
       "name": "Global Dollar"
+    },
+    {
+      "symbol": "BTW",
+      "name": "Bitway"
     },
     {
       "symbol": "PYUSD",
@@ -137,6 +137,10 @@
       "name": "Ondo US Dollar Yield"
     },
     {
+      "symbol": "SUI",
+      "name": "Sui"
+    },
+    {
       "symbol": "EURSAFO",
       "name": "Spiko Amundi Overnight Swap Fund (EUR)"
     },
@@ -145,28 +149,24 @@
       "name": "BlackRock USD Institutional Digital Liquidity Fund"
     },
     {
-      "symbol": "SUI",
-      "name": "Sui"
-    },
-    {
       "symbol": "GRAM",
       "name": "Gram (prev. Toncoin)"
-    },
-    {
-      "symbol": "USD1",
-      "name": "USD1"
     },
     {
       "symbol": "HBAR",
       "name": "Hedera"
     },
     {
-      "symbol": "SHIB",
-      "name": "Shiba Inu"
+      "symbol": "USD1",
+      "name": "USD1"
     },
     {
       "symbol": "TAO",
       "name": "Bittensor"
+    },
+    {
+      "symbol": "SHIB",
+      "name": "Shiba Inu"
     },
     {
       "symbol": "CRO",
@@ -177,12 +177,12 @@
       "name": "United Stables"
     },
     {
-      "symbol": "QNT",
-      "name": "Quant"
-    },
-    {
       "symbol": "OKB",
       "name": "OKB"
+    },
+    {
+      "symbol": "QNT",
+      "name": "Quant"
     },
     {
       "symbol": "PEPE",
@@ -193,12 +193,12 @@
       "name": "PAX Gold"
     },
     {
-      "symbol": "OUSD",
-      "name": "Open USD"
-    },
-    {
       "symbol": "ENA",
       "name": "Ethena"
+    },
+    {
+      "symbol": "OUSD",
+      "name": "Open USD"
     },
     {
       "symbol": "USDD",
@@ -213,12 +213,12 @@
       "name": "BFUSD"
     },
     {
-      "symbol": "JST",
-      "name": "JUST"
-    },
-    {
       "symbol": "VVV",
       "name": "Venice Token"
+    },
+    {
+      "symbol": "JST",
+      "name": "JUST"
     },
     {
       "symbol": "RAIN",
@@ -229,16 +229,20 @@
       "name": "USDGO"
     },
     {
-      "symbol": "PIEVERSE",
-      "name": "Pieverse"
+      "symbol": "HTX",
+      "name": "HTX DAO"
     },
     {
       "symbol": "M",
       "name": "MemeCore"
     },
     {
-      "symbol": "HTX",
-      "name": "HTX DAO"
+      "symbol": "PIEVERSE",
+      "name": "Pieverse"
+    },
+    {
+      "symbol": "MORPHO",
+      "name": "Morpho"
     },
     {
       "symbol": "ONDO",
@@ -251,10 +255,6 @@
     {
       "symbol": "ASTER",
       "name": "Aster"
-    },
-    {
-      "symbol": "MORPHO",
-      "name": "Morpho"
     },
     {
       "symbol": "DOT",
@@ -273,6 +273,10 @@
       "name": "Bitget Token"
     },
     {
+      "symbol": "WLD",
+      "name": "Worldcoin"
+    },
+    {
       "symbol": "ICP",
       "name": "Internet Computer"
     },
@@ -281,12 +285,12 @@
       "name": "Invesco Short Duration US Government Securities Fund"
     },
     {
-      "symbol": "WLD",
-      "name": "Worldcoin"
-    },
-    {
       "symbol": "ETC",
       "name": "Ethereum Classic"
+    },
+    {
+      "symbol": "ARB",
+      "name": "Arbitrum"
     },
     {
       "symbol": "GT",
@@ -295,10 +299,6 @@
     {
       "symbol": "GHO",
       "name": "GHO"
-    },
-    {
-      "symbol": "ARB",
-      "name": "Arbitrum"
     },
     {
       "symbol": "SOFID",
@@ -321,16 +321,16 @@
       "name": "POL (ex-MATIC)"
     },
     {
-      "symbol": "KAS",
-      "name": "Kaspa"
+      "symbol": "LIT",
+      "name": "Lighter"
     },
     {
       "symbol": "JAAA",
       "name": "Janus Henderson Anemoy AAA CLO Fund"
     },
     {
-      "symbol": "LIT",
-      "name": "Lighter"
+      "symbol": "KAS",
+      "name": "Kaspa"
     },
     {
       "symbol": "PI",
@@ -345,12 +345,12 @@
       "name": "Render"
     },
     {
-      "symbol": "BDX",
-      "name": "Beldex"
-    },
-    {
       "symbol": "USD0",
       "name": "Usual USD"
+    },
+    {
+      "symbol": "BDX",
+      "name": "Beldex"
     },
     {
       "symbol": "NEXO",
@@ -361,20 +361,20 @@
       "name": "EURC"
     },
     {
-      "symbol": "ATOM",
-      "name": "Cosmos Hub"
-    },
-    {
-      "symbol": "TUSD",
-      "name": "TrueUSD"
-    },
-    {
       "symbol": "XDC",
       "name": "XDC Network"
     },
     {
+      "symbol": "ATOM",
+      "name": "Cosmos Hub"
+    },
+    {
       "symbol": "INJ",
       "name": "Injective"
+    },
+    {
+      "symbol": "TUSD",
+      "name": "TrueUSD"
     },
     {
       "symbol": "币安人生",
@@ -401,10 +401,6 @@
       "name": "Provenance Blockchain"
     },
     {
-      "symbol": "APEPE",
-      "name": "Ape and Pepe"
-    },
-    {
       "symbol": "ETHFI",
       "name": "Ether.fi"
     },
@@ -413,20 +409,28 @@
       "name": "BitTorrent"
     },
     {
-      "symbol": "DASH",
-      "name": "Dash"
-    },
-    {
-      "symbol": "FLR",
-      "name": "Flare"
+      "symbol": "APEPE",
+      "name": "Ape and Pepe"
     },
     {
       "symbol": "FIL",
       "name": "Filecoin"
     },
     {
+      "symbol": "DASH",
+      "name": "Dash"
+    },
+    {
       "symbol": "DRV",
       "name": "Derive"
+    },
+    {
+      "symbol": "FLR",
+      "name": "Flare"
+    },
+    {
+      "symbol": "STRK",
+      "name": "Starknet"
     },
     {
       "symbol": "VET",
@@ -445,10 +449,6 @@
       "name": "Kinesis Gold"
     },
     {
-      "symbol": "STRK",
-      "name": "Starknet"
-    },
-    {
       "symbol": "RAY",
       "name": "Raydium"
     },
@@ -457,20 +457,20 @@
       "name": "ADI"
     },
     {
-      "symbol": "OUSG",
-      "name": "Ondo Short-Term U.S. Government Bond Fund"
-    },
-    {
       "symbol": "APT",
       "name": "Aptos"
     },
     {
-      "symbol": "TRUMP",
-      "name": "Official Trump"
+      "symbol": "OUSG",
+      "name": "Ondo Short-Term U.S. Government Bond Fund"
     },
     {
       "symbol": "BSV",
       "name": "Bitcoin SV"
+    },
+    {
+      "symbol": "TRUMP",
+      "name": "Official Trump"
     },
     {
       "symbol": "SAFO",
@@ -497,12 +497,12 @@
       "name": "Sun Token"
     },
     {
-      "symbol": "MGLO",
-      "name": "Midas Fasanara Global Open"
-    },
-    {
       "symbol": "TIA",
       "name": "Celestia"
+    },
+    {
+      "symbol": "MGLO",
+      "name": "Midas Fasanara Global Open"
     },
     {
       "symbol": "PC0000031",
@@ -537,36 +537,40 @@
       "name": "Curve DAO"
     },
     {
-      "symbol": "PENGU",
-      "name": "Pudgy Penguins"
-    },
-    {
-      "symbol": "OZO",
-      "name": "Ozone Chain"
-    },
-    {
       "symbol": "LUNC",
       "name": "Terra Luna Classic"
+    },
+    {
+      "symbol": "PENGU",
+      "name": "Pudgy Penguins"
     },
     {
       "symbol": "SEI",
       "name": "Sei"
     },
     {
-      "symbol": "BEAM",
-      "name": "Beam"
-    },
-    {
       "symbol": "OHM",
       "name": "Olympus"
+    },
+    {
+      "symbol": "FET",
+      "name": "Artificial Superintelligence Alliance"
+    },
+    {
+      "symbol": "OZO",
+      "name": "Ozone Chain"
+    },
+    {
+      "symbol": "UB",
+      "name": "Unibase"
     },
     {
       "symbol": "SENT",
       "name": "Sentient"
     },
     {
-      "symbol": "FET",
-      "name": "Artificial Superintelligence Alliance"
+      "symbol": "BEAM",
+      "name": "Beam"
     },
     {
       "symbol": "XTZ",
@@ -577,28 +581,20 @@
       "name": "Monad"
     },
     {
-      "symbol": "UB",
-      "name": "Unibase"
-    },
-    {
-      "symbol": "KAIA",
-      "name": "Kaia"
+      "symbol": "GNO",
+      "name": "Gnosis"
     },
     {
       "symbol": "USX",
       "name": "USX"
     },
     {
-      "symbol": "CAP",
-      "name": "Cap"
+      "symbol": "KAIA",
+      "name": "Kaia"
     },
     {
       "symbol": "EURCV",
       "name": "EUR CoinVertible"
-    },
-    {
-      "symbol": "GNO",
-      "name": "Gnosis"
     },
     {
       "symbol": "USTBL",
@@ -609,10 +605,6 @@
       "name": "Virtuals Protocol"
     },
     {
-      "symbol": "YLDS",
-      "name": "YLDS"
-    },
-    {
       "symbol": "WLFI",
       "name": "World Liberty Financial"
     },
@@ -621,8 +613,12 @@
       "name": "Conflux"
     },
     {
-      "symbol": "NOPAL",
-      "name": "Nest BlackOpal LiquidStone II Vault"
+      "symbol": "YLDS",
+      "name": "YLDS"
+    },
+    {
+      "symbol": "FF",
+      "name": "Falcon Finance"
     },
     {
       "symbol": "BONK",
@@ -631,6 +627,14 @@
     {
       "symbol": "NVDAB",
       "name": "NVIDIA (bStocks Tokenized Stock)"
+    },
+    {
+      "symbol": "LDO",
+      "name": "Lido DAO"
+    },
+    {
+      "symbol": "NOPAL",
+      "name": "Nest BlackOpal LiquidStone II Vault"
     },
     {
       "symbol": "PC0000033",
@@ -645,24 +649,20 @@
       "name": "AINFT"
     },
     {
-      "symbol": "LDO",
-      "name": "Lido DAO"
+      "symbol": "KAG",
+      "name": "Kinesis Silver"
     },
     {
       "symbol": "KOGE",
       "name": "KOGE"
     },
     {
-      "symbol": "KAG",
-      "name": "Kinesis Silver"
-    },
-    {
-      "symbol": "O",
-      "name": "o1.exchange"
-    },
-    {
       "symbol": "GRT",
       "name": "The Graph"
+    },
+    {
+      "symbol": "PENDLE",
+      "name": "Pendle"
     },
     {
       "symbol": "DCR",
@@ -673,88 +673,88 @@
       "name": "GUSD"
     },
     {
-      "symbol": "PENDLE",
-      "name": "Pendle"
-    },
-    {
-      "symbol": "BP",
-      "name": "Backpack"
-    },
-    {
       "symbol": "OP",
       "name": "Optimism"
-    },
-    {
-      "symbol": "FF",
-      "name": "Falcon Finance"
     },
     {
       "symbol": "SHFL",
       "name": "Shuffle"
     },
     {
-      "symbol": "KITE",
-      "name": "Kite"
-    },
-    {
-      "symbol": "RUNE",
-      "name": "THORChain"
-    },
-    {
-      "symbol": "VSN",
-      "name": "Vision"
+      "symbol": "BP",
+      "name": "Backpack"
     },
     {
       "symbol": "SOON",
       "name": "SOON"
     },
     {
+      "symbol": "CAP",
+      "name": "Cap"
+    },
+    {
+      "symbol": "RUNE",
+      "name": "THORChain"
+    },
+    {
+      "symbol": "KITE",
+      "name": "Kite"
+    },
+    {
+      "symbol": "VSN",
+      "name": "Vision"
+    },
+    {
       "symbol": "FLOKI",
       "name": "FLOKI"
-    },
-    {
-      "symbol": "NVDAX",
-      "name": "NVIDIA xStock"
-    },
-    {
-      "symbol": "CASH",
-      "name": "CASH"
-    },
-    {
-      "symbol": "ZBCN",
-      "name": "Zebec Network"
-    },
-    {
-      "symbol": "GEOD",
-      "name": "Geodnet"
-    },
-    {
-      "symbol": "PC0000097",
-      "name": "Tradable LatAm Fintech SSTN"
-    },
-    {
-      "symbol": "DGAI",
-      "name": "DGrid AI"
-    },
-    {
-      "symbol": "QRL",
-      "name": "Quantum Resistant Ledger"
     },
     {
       "symbol": "JASMY",
       "name": "JasmyCoin"
     },
     {
-      "symbol": "MX",
-      "name": "MX"
+      "symbol": "NVDAX",
+      "name": "NVIDIA xStock"
     },
     {
       "symbol": "CARDS",
       "name": "Collector Crypt"
     },
     {
+      "symbol": "GEOD",
+      "name": "Geodnet"
+    },
+    {
+      "symbol": "CASH",
+      "name": "CASH"
+    },
+    {
+      "symbol": "DGAI",
+      "name": "DGrid AI"
+    },
+    {
+      "symbol": "ZBCN",
+      "name": "Zebec Network"
+    },
+    {
+      "symbol": "PC0000097",
+      "name": "Tradable LatAm Fintech SSTN"
+    },
+    {
+      "symbol": "QRL",
+      "name": "Quantum Resistant Ledger"
+    },
+    {
+      "symbol": "MX",
+      "name": "MX"
+    },
+    {
       "symbol": "GOMINING",
       "name": "GoMining Token"
+    },
+    {
+      "symbol": "O",
+      "name": "o1.exchange"
     },
     {
       "symbol": "CRVUSD",
@@ -773,20 +773,20 @@
       "name": "Quack AI"
     },
     {
-      "symbol": "SPCXB",
-      "name": "SpaceX (bStocks Tokenized Stock)"
-    },
-    {
-      "symbol": "USDF",
-      "name": "Aster USDF"
-    },
-    {
       "symbol": "XPL",
       "name": "Plasma"
     },
     {
+      "symbol": "SPCXB",
+      "name": "SpaceX (bStocks Tokenized Stock)"
+    },
+    {
       "symbol": "ENS",
       "name": "Ethereum Name Service"
+    },
+    {
+      "symbol": "USDF",
+      "name": "Aster USDF"
     },
     {
       "symbol": "IOTA",
@@ -797,7 +797,7 @@
       "name": "apyUSD"
     }
   ],
-  "updated_at": "2026-12-17T06:43:11.111090+00:00",
+  "updated_at": "2026-12-17T13:51:45.218794+00:00",
   "slot_minutes": 15,
   "quality_summary": {
     "sample_n": 5,
