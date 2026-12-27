@@ -177,12 +177,12 @@
       "name": "OKB"
     },
     {
-      "symbol": "QNT",
-      "name": "Quant"
-    },
-    {
       "symbol": "CRO",
       "name": "Cronos"
+    },
+    {
+      "symbol": "QNT",
+      "name": "Quant"
     },
     {
       "symbol": "VVV",
@@ -213,6 +213,10 @@
       "name": "BFUSD"
     },
     {
+      "symbol": "RAIN",
+      "name": "Rain"
+    },
+    {
       "symbol": "USDGO",
       "name": "USDGO"
     },
@@ -231,10 +235,6 @@
     {
       "symbol": "JST",
       "name": "JUST"
-    },
-    {
-      "symbol": "RAIN",
-      "name": "Rain"
     },
     {
       "symbol": "MORPHO",
@@ -277,12 +277,12 @@
       "name": "Ethereum Classic"
     },
     {
-      "symbol": "ARB",
-      "name": "Arbitrum"
-    },
-    {
       "symbol": "SOFID",
       "name": "SoFiUSD"
+    },
+    {
+      "symbol": "ARB",
+      "name": "Arbitrum"
     },
     {
       "symbol": "ONDO",
@@ -313,12 +313,12 @@
       "name": "Jupiter"
     },
     {
-      "symbol": "PI",
-      "name": "Pi Network"
-    },
-    {
       "symbol": "LIT",
       "name": "Lighter"
+    },
+    {
+      "symbol": "PI",
+      "name": "Pi Network"
     },
     {
       "symbol": "JAAA",
@@ -345,10 +345,6 @@
       "name": "Render"
     },
     {
-      "symbol": "BTW",
-      "name": "Bitway"
-    },
-    {
       "symbol": "XDC",
       "name": "XDC Network"
     },
@@ -357,20 +353,24 @@
       "name": "币安人生 (BinanceLife)"
     },
     {
+      "symbol": "USD0",
+      "name": "Usual USD"
+    },
+    {
       "symbol": "BDX",
       "name": "Beldex"
     },
     {
-      "symbol": "USD0",
-      "name": "Usual USD"
+      "symbol": "CAKE",
+      "name": "PancakeSwap"
     },
     {
       "symbol": "EURC",
       "name": "EURC"
     },
     {
-      "symbol": "CAKE",
-      "name": "PancakeSwap"
+      "symbol": "BTW",
+      "name": "Bitway"
     },
     {
       "symbol": "INJ",
@@ -409,12 +409,12 @@
       "name": "Dash"
     },
     {
-      "symbol": "BTT",
-      "name": "BitTorrent"
-    },
-    {
       "symbol": "KCS",
       "name": "KuCoin"
+    },
+    {
+      "symbol": "BTT",
+      "name": "BitTorrent"
     },
     {
       "symbol": "FIL",
@@ -437,6 +437,10 @@
       "name": "Flare"
     },
     {
+      "symbol": "DRV",
+      "name": "Derive"
+    },
+    {
       "symbol": "ETHFI",
       "name": "Ether.fi"
     },
@@ -445,20 +449,12 @@
       "name": "Stacks"
     },
     {
-      "symbol": "DRV",
-      "name": "Derive"
-    },
-    {
       "symbol": "AERO",
       "name": "Aero"
     },
     {
       "symbol": "PYTH",
       "name": "Pyth Network"
-    },
-    {
-      "symbol": "KAU",
-      "name": "Kinesis Gold"
     },
     {
       "symbol": "APT",
@@ -471,6 +467,10 @@
     {
       "symbol": "ADI",
       "name": "ADI"
+    },
+    {
+      "symbol": "KAU",
+      "name": "Kinesis Gold"
     },
     {
       "symbol": "OUSG",
@@ -513,16 +513,16 @@
       "name": "Midas Fasanara Global Open"
     },
     {
-      "symbol": "MON",
-      "name": "Monad"
-    },
-    {
       "symbol": "SPX",
       "name": "SPX6900"
     },
     {
       "symbol": "TIA",
       "name": "Celestia"
+    },
+    {
+      "symbol": "MON",
+      "name": "Monad"
     },
     {
       "symbol": "PC0000031",
@@ -569,12 +569,12 @@
       "name": "Ozone Chain"
     },
     {
-      "symbol": "SENT",
-      "name": "Sentient"
-    },
-    {
       "symbol": "LUNC",
       "name": "Terra Luna Classic"
+    },
+    {
+      "symbol": "SENT",
+      "name": "Sentient"
     },
     {
       "symbol": "BEAM",
@@ -597,12 +597,12 @@
       "name": "Artificial Superintelligence Alliance"
     },
     {
-      "symbol": "LDO",
-      "name": "Lido DAO"
-    },
-    {
       "symbol": "GNO",
       "name": "Gnosis"
+    },
+    {
+      "symbol": "LDO",
+      "name": "Lido DAO"
     },
     {
       "symbol": "USTBL",
@@ -613,12 +613,12 @@
       "name": "World Liberty Financial"
     },
     {
-      "symbol": "KAIA",
-      "name": "Kaia"
-    },
-    {
       "symbol": "NOPAL",
       "name": "Nest BlackOpal LiquidStone II Vault"
+    },
+    {
+      "symbol": "KAIA",
+      "name": "Kaia"
     },
     {
       "symbol": "BONK",
@@ -649,14 +649,6 @@
       "name": "AINFT"
     },
     {
-      "symbol": "GRT",
-      "name": "The Graph"
-    },
-    {
-      "symbol": "NVDAX",
-      "name": "NVIDIA xStock"
-    },
-    {
       "symbol": "REUSD",
       "name": "Re Protocol reUSD"
     },
@@ -665,28 +657,36 @@
       "name": "THORChain"
     },
     {
+      "symbol": "NVDAX",
+      "name": "NVIDIA xStock"
+    },
+    {
       "symbol": "CFX",
       "name": "Conflux"
     },
     {
-      "symbol": "FF",
-      "name": "Falcon Finance"
+      "symbol": "GRT",
+      "name": "The Graph"
     },
     {
       "symbol": "GUSD",
       "name": "GUSD"
     },
     {
+      "symbol": "FF",
+      "name": "Falcon Finance"
+    },
+    {
       "symbol": "KAG",
       "name": "Kinesis Silver"
     },
     {
-      "symbol": "FLOKI",
-      "name": "FLOKI"
-    },
-    {
       "symbol": "VSN",
       "name": "Vision"
+    },
+    {
+      "symbol": "FLOKI",
+      "name": "FLOKI"
     },
     {
       "symbol": "OP",
@@ -697,12 +697,12 @@
       "name": "Geodnet"
     },
     {
-      "symbol": "ZBCN",
-      "name": "Zebec Network"
-    },
-    {
       "symbol": "CASH",
       "name": "CASH"
+    },
+    {
+      "symbol": "ZBCN",
+      "name": "Zebec Network"
     },
     {
       "symbol": "DCR",
@@ -757,16 +757,12 @@
       "name": "JPYSC"
     },
     {
-      "symbol": "SPCXB",
-      "name": "SpaceX (bStocks Tokenized Stock)"
-    },
-    {
       "symbol": "ENS",
       "name": "Ethereum Name Service"
     },
     {
-      "symbol": "Q",
-      "name": "Quack AI"
+      "symbol": "SPCXB",
+      "name": "SpaceX (bStocks Tokenized Stock)"
     },
     {
       "symbol": "USDF",
@@ -775,6 +771,10 @@
     {
       "symbol": "SOON",
       "name": "SOON"
+    },
+    {
+      "symbol": "Q",
+      "name": "Quack AI"
     },
     {
       "symbol": "APYUSD",
@@ -797,7 +797,7 @@
       "name": "Theo Short Duration US Treasury Fund"
     }
   ],
-  "updated_at": "2026-12-26T22:52:59.431166+00:00",
+  "updated_at": "2026-12-27T02:04:35.644770+00:00",
   "slot_minutes": 15,
   "quality_summary": {
     "sample_n": 5,
